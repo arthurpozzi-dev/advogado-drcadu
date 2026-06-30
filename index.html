@@ -64,7 +64,7 @@
 
   /* hero */
   .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero-photo{position:absolute;bottom:-8vh;right:calc(8% + 210px);transform:translateX(50%);z-index:1}
+  .hero-photo{position:absolute;bottom:0;right:calc(8% + 210px);transform:translateX(50%);z-index:1}
   .hero-photo .ov{position:absolute;inset:0;background:linear-gradient(90deg,var(--surface) 0%,rgba(12,20,28,.65) 28%,rgba(12,20,28,.15) 60%,rgba(12,20,28,.55) 100%)}
   .hero-photo .tag{position:absolute;bottom:32px;right:32px;font-family:monospace;font-size:11px;letter-spacing:.14em;color:#5b6470;text-transform:uppercase}
   .divider-glow{position:absolute;bottom:0;left:0;right:0;height:2px;
@@ -200,7 +200,7 @@
   .hero-bg .lines{position:absolute;inset:0;opacity:.6;
     background:repeating-linear-gradient(90deg,rgba(143,145,149,.045) 0 1px,transparent 1px 116px)}
   .hero-bg .wm-shield{position:absolute;right:8%;top:50%;transform:translateY(-50%);width:420px;height:auto;opacity:.06}
-  .hero-photo img{position:static;height:min(112vh,1400px);width:auto;
+  .hero-photo img{position:static;height:650px;width:auto;
     -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
   .photo-ph{position:absolute;bottom:0;right:5%;width:min(86%,440px);height:84%;z-index:1;
     display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding-bottom:30px;
@@ -233,8 +233,7 @@
     /* no mobile o conteúdo empilha: altura natural, sem forçar 1 tela (evita corte) */
     section,.hero{min-height:auto;display:block;padding:56px 0}
     h1{font-size:34px}h2{font-size:28px}.final h2{font-size:32px}
-    .hero-photo{position:relative;right:auto;bottom:auto;transform:none;width:100%;max-width:320px;height:auto;margin:8px auto 0}
-    .hero-photo img{position:relative;width:100%;height:auto;-webkit-mask-image:none;mask-image:none}
+    .hero-photo{display:none}
     .photo-ph{position:relative;right:auto;width:100%;height:230px;padding-bottom:18px}
     .chip{display:none}
     .hero-bg .wm-shield{display:none}
