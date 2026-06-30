@@ -64,7 +64,7 @@
 
   /* hero */
   .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero-photo{position:absolute;top:0;right:0;width:52%;height:100%}
+  .hero-photo{position:absolute;bottom:-8vh;right:calc(8% + 210px);transform:translateX(50%);z-index:1}
   .hero-photo .ov{position:absolute;inset:0;background:linear-gradient(90deg,var(--surface) 0%,rgba(12,20,28,.65) 28%,rgba(12,20,28,.15) 60%,rgba(12,20,28,.55) 100%)}
   .hero-photo .tag{position:absolute;bottom:32px;right:32px;font-family:monospace;font-size:11px;letter-spacing:.14em;color:#5b6470;text-transform:uppercase}
   .divider-glow{position:absolute;bottom:0;left:0;right:0;height:2px;
@@ -200,8 +200,8 @@
   .hero-bg .lines{position:absolute;inset:0;opacity:.6;
     background:repeating-linear-gradient(90deg,rgba(143,145,149,.045) 0 1px,transparent 1px 116px)}
   .hero-bg .wm-shield{position:absolute;right:8%;top:50%;transform:translateY(-50%);width:420px;height:auto;opacity:.06}
-  .hero-photo img{position:absolute;bottom:0;right:0;width:min(100%,720px);height:auto;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+  .hero-photo img{position:static;height:min(112vh,1400px);width:auto;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
   .photo-ph{position:absolute;bottom:0;right:5%;width:min(86%,440px);height:84%;z-index:1;
     display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding-bottom:30px;
     border:1px dashed rgba(238,189,142,.22);border-bottom:0;border-radius:10px 10px 0 0;
@@ -233,7 +233,7 @@
     /* no mobile o conteúdo empilha: altura natural, sem forçar 1 tela (evita corte) */
     section,.hero{min-height:auto;display:block;padding:56px 0}
     h1{font-size:34px}h2{font-size:28px}.final h2{font-size:32px}
-    .hero-photo{position:relative;width:100%;height:auto;margin-top:8px}
+    .hero-photo{position:relative;right:auto;bottom:auto;transform:none;width:100%;max-width:320px;height:auto;margin:8px auto 0}
     .hero-photo img{position:relative;width:100%;height:auto;-webkit-mask-image:none;mask-image:none}
     .photo-ph{position:relative;right:auto;width:100%;height:230px;padding-bottom:18px}
     .chip{display:none}
@@ -262,21 +262,15 @@
       <text x="100" y="152" text-anchor="middle" font-family="'Libre Caslon Text',serif" font-size="92" fill="#eebd8e">CE</text>
     </svg>
   </div>
+  <div class="hero-photo">
+    <img src="Hero.png" alt="Dr. Carlos Eduardo, advogado empresarial">
+  </div>
   <div class="divider-glow"></div>
   <div class="container">
     <div class="hero-logo">
-      <span class="brand" aria-label="Dr. Carlos Eduardo — Advocacia Empresarial">
-        <svg class="mark" viewBox="0 0 44 52" fill="none" aria-hidden="true">
-          <defs><linearGradient id="bz1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cb9c"/><stop offset=".5" stop-color="#d29a5c"/><stop offset="1" stop-color="#b9803f"/></linearGradient></defs>
-          <path d="M4 7 H40 V28 C40 41 23 49 22 49 C21 49 4 41 4 28 Z" fill="rgba(238,189,142,.06)" stroke="url(#bz1)" stroke-width="1.6"/>
-          <text x="22" y="31" text-anchor="middle" font-family="'Libre Caslon Text',serif" font-size="18" fill="url(#bz1)">CE</text>
-          <path d="M14 37 H30" stroke="url(#bz1)" stroke-width="1" opacity=".75"/>
-        </svg>
-        <span class="wm">
-          <span class="name"><span class="dr">Dr.</span> Carlos Eduardo</span>
-          <span class="tag">Advocacia Empresarial</span>
-        </span>
-      </span>
+      <a href="https://cursoempresablindada.com.br/" target="_blank" rel="noopener" aria-label="Curso Blindagem Empresarial">
+        <img src="Logo-colorida.svg" alt="Dr. Carlos Eduardo — Advocacia Empresarial">
+      </a>
     </div>
     <div class="hero-body" data-hero>
       <span class="eyebrow">Blindagem patrimonial · consultoria com o Dr. Carlos Eduardo</span>
@@ -286,7 +280,7 @@
       <div class="ticks">
         <div class="tick"><span>✓</span> Atendimento no Brasil todo</div>
         <div class="tick"><span>✓</span> Primeira análise sem compromisso</div>
-        <div class="tick"><span>✓</span> Advogado OAB/[UF]</div>
+        <div class="tick"><span>✓</span> Advogado OAB/SP</div>
       </div>
     </div>
   </div>
@@ -332,7 +326,7 @@
       <div class="eyebrow">Curso Blindagem Empresarial</div>
       <div class="big">O método que o Dr. Carlos Eduardo usa pra blindar empresas, agora <em class="bz">ensinado por ele.</em></div>
       <p class="sub">No curso Blindagem Empresarial, o Dr. Carlos Eduardo abre o passo a passo que protege o patrimônio de quem empreende: holding, separação entre você e a empresa, planejamento tributário e blindagem de contratos. Direto ao ponto, sem juridiquês.</p>
-      <a class="btn btn-bronze btn-sm" data-wa="curso" href="https://wa.me/5511983090625" target="_blank" rel="noopener" style="margin-top:30px">Entrar em Contato</a>
+      <a class="btn btn-bronze btn-sm" href="https://cursoempresablindada.com.br/" target="_blank" rel="noopener" style="margin-top:30px">Quero Aprender a Blindar minha Empresa</a>
     </div>
   </div>
 </section>
@@ -381,7 +375,7 @@
     <div class="auth" data-reveal-stagger>
       <div class="auth-photo">
         <div class="top"></div>
-        <img src="dr-carlos-eduardo.png" alt="Dr. Carlos Eduardo, advogado empresarial">
+        <img src="Carlos.jpeg" alt="Dr. Carlos Eduardo, advogado empresarial">
         <div class="ov"></div>
       </div>
       <div>
@@ -391,7 +385,7 @@
         <p>São mais de 25 anos como advogado empresarial, atuando inclusive com grandes empresas. O Dr. Carlos Eduardo viu de perto o que acontece quando o negócio cresce sem olhar pro jurídico: passivo trabalhista que come o caixa, autuação que chega sem aviso, contrato que vira arma do outro lado.</p>
         <p>Diferente do advogado que espera o problema aparecer, ele vai até o cliente e enxerga o risco antes de virar crise. <span class="accent">Consultivo, não reativo.</span> É esse mesmo olhar que estrutura a sua empresa.</p>
         <div class="creds">
-          <div class="cred">Advogado — OAB/[UF] nº [000.000]</div>
+          <div class="cred">Advogado — OAB/SP nº [000.000]</div>
           <div class="cred">+25 anos de advocacia empresarial</div>
           <div class="cred">Foco em proteção patrimonial preventiva, no Brasil todo</div>
         </div>
@@ -435,7 +429,6 @@
         <div class="who"><b>Patrícia L.</b><span>Fundadora · Serviços</span></div>
       </div>
     </div>
-    <div class="note">[ depoimentos de EXEMPLO — substituir pelos reais e autorizados pelo cliente antes de publicar (OAB) ]</div>
   </div>
 </section>
 
@@ -474,22 +467,16 @@
 <!-- ============ FOOTER ============ -->
 <footer>
   <div class="container">
-    <span class="brand sm" aria-label="Dr. Carlos Eduardo — Advocacia Empresarial">
-      <svg class="mark" viewBox="0 0 44 52" fill="none" aria-hidden="true">
-        <defs><linearGradient id="bz2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2cb9c"/><stop offset=".5" stop-color="#d29a5c"/><stop offset="1" stop-color="#b9803f"/></linearGradient></defs>
-        <path d="M4 7 H40 V28 C40 41 23 49 22 49 C21 49 4 41 4 28 Z" fill="rgba(238,189,142,.06)" stroke="url(#bz2)" stroke-width="1.6"/>
-        <text x="22" y="31" text-anchor="middle" font-family="'Libre Caslon Text',serif" font-size="18" fill="url(#bz2)">CE</text>
-        <path d="M14 37 H30" stroke="url(#bz2)" stroke-width="1" opacity=".75"/>
-      </svg>
-      <span class="wm"><span class="name"><span class="dr">Dr.</span> Carlos Eduardo</span><span class="tag">Advocacia Empresarial</span></span>
-    </span>
+    <a href="https://cursoempresablindada.com.br/" target="_blank" rel="noopener" aria-label="Curso Blindagem Empresarial">
+      <img src="Logo-colorida.svg" alt="Dr. Carlos Eduardo — Advocacia Empresarial">
+    </a>
     <div class="foot-sig">Dr. Carlos Eduardo Arteze · Arteze Advogados · artezeadvogados.com.br</div>
     <div class="foot-links">
       <a href="#topo">Início</a>
       <a href="https://www.instagram.com/advogadodaweb/" target="_blank" rel="noopener">Instagram</a>
       <a data-wa="curso" href="https://wa.me/5511983090625" target="_blank" rel="noopener">Entrar em Contato</a>
     </div>
-    <p class="legal">Dr. Carlos Eduardo Arteze — Advogado, OAB/[UF] nº [000.000]. Conteúdo de caráter informativo, sem captação de clientela e sem promessa de resultado, conforme o Código de Ética e o Provimento nº 205/2021 da OAB. Cada caso é analisado individualmente e a estrutura adequada varia conforme a situação. © 2026 Dr. Carlos Eduardo.</p>
+    <p class="legal">Dr. Carlos Eduardo Arteze — Advogado, OAB/SP nº [000.000]. Conteúdo de caráter informativo, sem captação de clientela e sem promessa de resultado, conforme o Código de Ética e o Provimento nº 205/2021 da OAB. Cada caso é analisado individualmente e a estrutura adequada varia conforme a situação. © 2026 Dr. Carlos Eduardo.</p>
   </div>
 </footer>
 
